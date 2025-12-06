@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Invitación boda Mariana & Luis</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mariana & Luis · Nuestra boda 2026">
+  <meta property="og:description" content="Haz clic para ver todos los detalles de la invitación. ¡Te esperamos!">
+  <meta property="og:image" content="AQUÍ_LA_URL_DE_TU_IMAGEN">
+  <meta property="og:url" content="https://TU_USUARIO.github.io/boda-luis-mariana">
+  <meta property="og:type" content="website">
+
+  <!-- Redirección automática -->
+  <meta http-equiv="refresh" content="0; url=https://app.wediweb.com/invitations/boda-mariana-luis-2026-07-11-1400-69234e1911f6e">
+</head>
+<body>
+</body>
+</html>
